@@ -1,0 +1,44 @@
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 69.91px;
+    overflow-x: hidden;
+}
+body{
+    color: white;
+    white-space: nowrap;
+    font-family: "Montserrat", sans-serif;
+    padding: 0;
+    margin: 0;
+}
+.header{
+    background-color: rgb(2, 2, 26);
+}
+.navs-li{
+    width: 100%;
+    position: fixed;
+}
+.nav-title-div{
+    display: flex;
+    flex-direction: column;
+}
+.disc-title{
+    font-size: 13px;
+    opacity: 0.5;
+    margin-top: -1px;
+    letter-spacing: .8px;
+}
+.navs-li ul{
+    display: flex;
+    flex-direction: row !important;
+    gap: 25px;
+    list-style: none;
+    justify-content: flex-end;
+    margin-right: 40px;
+    margin-left: 20px;
+}
+.navs-li a{
+    color: white !important;
+    font-size: 19px;
+    text-decoration: none;
+    cursor: pointer;
+}
