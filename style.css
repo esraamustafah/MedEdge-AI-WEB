@@ -41,4 +41,41 @@ body{
     font-size: 19px;
     text-decoration: none;
     cursor: pointer;
+    display: inline-block;
+    transition: all ease 0.3s;
+}
+.navs-li ul a:hover{
+    transform : scale(1.05);
+    color: blue !important;
+}
+.image-nav{
+    height: 50px;
+    width:60px;
+    margin-top: 10px;
+}
+.nav-header-1 {
+    position: fixed;
+    background-color: rgb(1, 1, 16);
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    overflow: hidden;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+}
+.nav-img-div{
+    display : flex;
+    flex-direction: row;
+}
+.nav-title{
+    margin-bottom: 0px;
+}
+.nav-title-div{
+    margin-top: -5px;
+    margin-left: 3px;
+}
+.titles-div{
+    display: flex;
+    flex-direction: column;
 }
